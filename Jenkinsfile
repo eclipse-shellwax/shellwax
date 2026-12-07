@@ -8,7 +8,7 @@ pipeline {
 		label 'ubuntu-latest'
 	}
 	tools {
-		maven 'apache-maven-3.9.12'
+		maven 'apache-maven-3.10.0'
 		jdk 'temurin-jdk25-latest'
 	}
 	stages {
