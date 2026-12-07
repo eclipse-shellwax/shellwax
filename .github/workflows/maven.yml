@@ -67,7 +67,7 @@ jobs:
         name: shellwax-p2-repository
         path: org.eclipse.shellwax.site/target/repository/
         if-no-files-found: error
-    - name: SCP artifacts to download.eclipse.org
+    - name: Deploy snapshots to download.eclipse.org
       if: github.event_name == 'push' && github.ref == 'refs/heads/master' && github.repository == 'eclipse-shellwax/shellwax'
       uses: appleboy/scp-action@ff85246acaad7bdce478db94a363cd2bf7c90345 # v1
       with:
@@ -76,6 +76,6 @@ jobs:
         key: ${{ secrets.SCP_KEY }}
         passphrase: ${{ secrets.SCP_PASSPHRASE }}
         source: "org.eclipse.shellwax.site/target/repository/**"
-        target: "/home/data/httpd/download.eclipse.org/shellwax/ghasnapshots/"
+        target: "/home/data/httpd/download.eclipse.org/shellwax/snapshots/"
         rm: true
         strip_components: 2
