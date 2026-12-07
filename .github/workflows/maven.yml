@@ -78,4 +78,4 @@ jobs:
         source: "org.eclipse.shellwax.site/target/repository/**"
         target: "/home/data/httpd/download.eclipse.org/shellwax/snapshots/"
         rm: true
-        strip_components: 2
+        strip_components: 3
