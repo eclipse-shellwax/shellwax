@@ -27,7 +27,7 @@ This page describes the noteworthy improvements provided by each release of Ecli
 * Newly created launch configurations are named after the script file.
 
 ### Bash LS update ###
-* Bash LSP dependency has been updated to version 5.6.0 . See [changelog](https://github.com/bash-lsp/bash-language-server/blob/main/server/CHANGELOG.md#560 ) for details.
+* Bash LSP dependency has been updated to version 5.8.1 . See [release notes](https://github.com/bash-lsp/bash-language-server/releases/tag/server-5.8.1) for details.
 
 ## 1.3.0
 
